@@ -5,7 +5,7 @@ const dotenv = require('dotenv').config()
 const cors = require('cors')
 const productRoutes = require('./routes/productRoutes')
 
-app.use(cors())
+app.use(cors({origin:"https://ecom-pc3zt9qzk-2303a51585s-projects.vercel.app/"}))
 app.use(express.json())
 
 connectDb()
